@@ -22,8 +22,7 @@ def main():
             dealers_hand = deal(deck_list)
             print("Here is the dealers cards!")
             print(dealers_hand)
-            if players_hand.values < 21:
-                print("you busted!")
+            print(players_hand.values)
 
         else:
             print("Error: Invalid input. Type 'deal' to play.")
